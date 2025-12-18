@@ -1,0 +1,14 @@
+# Şifreleri gizle (Çok Önemli)
+.env
+
+# Veritabanı klasörünü gizle
+mysql_data/
+db_data/
+
+# WordPress dosya klasörünü gizle
+wp_data/
+html/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
